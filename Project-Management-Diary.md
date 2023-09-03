@@ -26,7 +26,7 @@ Set up Angular App
 Made first commit on GitHub
 
 # 19/8/23 - 31/8/23
-Made commits on GitHub for individual component of the Angular App
+Made commits on GitHub for individual components of the Angular App
 
 # 31/8/23
 Finished Spring Boot Application
