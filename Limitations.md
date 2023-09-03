@@ -2,3 +2,9 @@
 
 ###Screenshots
 ![image](https://github.com/HerbertJames831/Herbert-s-Patient-Management-System-App/assets/91437818/5930d1b5-5ad0-44ed-839d-86062ed82f38)
+
+![image](https://github.com/HerbertJames831/Herbert-s-Patient-Management-System-App/assets/91437818/c7aa2c44-4c4e-4343-bbf7-382c53067a1b)
+
+![image](https://github.com/HerbertJames831/Herbert-s-Patient-Management-System-App/assets/91437818/39f45364-dcdd-4180-82d6-bbd7c3a0f1fa)
+
+![image](https://github.com/HerbertJames831/Herbert-s-Patient-Management-System-App/assets/91437818/c639b541-5788-4275-b1e6-8dd636e451f1)
