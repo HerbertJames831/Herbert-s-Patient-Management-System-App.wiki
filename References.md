@@ -228,6 +228,10 @@ https://rxjs.dev/deprecations/subscribe-arguments
 ## Irish Names & Surnames  - Irish Family History Centre
 https://www.irishfamilyhistorycentre.com/article/irish-names-surnames/
 
+
+## What is a REST API?
+https://www.ibm.com/topics/rest-apis
+
 # Important YouTube Links to Help with Project
 ## GitHub- How to upload existing project into GitHub
 https://www.youtube.com/watch?v=nHk53YnrE5k 
