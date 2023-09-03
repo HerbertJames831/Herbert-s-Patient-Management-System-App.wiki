@@ -4,11 +4,11 @@
 
 # 30/7/23
 
-I devised potential project ideas for example Cafe Management System and Patient Management System
+###I devised potential project ideas for example Cafe Management System and Patient Management System
 
-#31/7/23
+# 31/7/23
 
-Decided the project idea was going to be based on a Patient Management System
+#Decided the project idea was going to be based on a Patient Management System
 
 #1/8/23
 
