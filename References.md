@@ -226,3 +226,65 @@ https://rxjs.dev/deprecations/subscribe-arguments
 
 ## Irish Names & Surnames  - Irish Family History Centre
 https://www.irishfamilyhistorycentre.com/article/irish-names-surnames/
+
+# Important YouTube Links to Help with Project
+## GitHub- How to upload existing project into GitHub
+https://www.youtube.com/watch?v=nHk53YnrE5k 
+
+## 12 Push an existing repository from the command line to GitHub| Code with MMAK
+https://www.youtube.com/watch?v=w1eKbfvAu0I 
+
+## How to add a new project to an existing GitHub repository
+https://www.youtube.com/watch?v=gHgidwb50lQ&t=48s
+
+## How to resolve merge conflicts in Visual Studio Code|Fast tutorial 2020
+https://www.youtube.com/watch?v=QmKdodJU-js 
+
+## Git error Fatal: remote origin already exists(Quick Fix)
+https://www.youtube.com/watch?v=H3KjgiBaakM 
+
+## Access to XMLHttpRequest has been blocked by CORS policy No Access-Control-Allow-Origin header found
+https://www.youtube.com/watch?v=Tmib_2sCPww 
+
+## Access to XMLHttpRequest at ‘http://localhost has been blocked by CORS policy|CORS error|Gamer26
+https://www.youtube.com/watch?v=tfoPXkJ9i4M 
+
+## Fix CORS errors in Angular(when you have access to API) | QUICK FIX
+https://www.youtube.com/watch?v=Whgr8DKfs6U 
+
+## Spring Boot – Enable Cross Origin Request for a REST API| Enable CORS
+https://www.youtube.com/watch?v=X2hjlquVess&t=440s 
+
+## CORS Spring-boot+ Angular6 access-control-allow-origin cross origin problem resolved
+https://www.youtube.com/watch?v=wMXU3dQWoOI 
+
+## How to Publish your project on GitHub with VS Code
+https://www.youtube.com/watch?v=0e6LqN2LvRM 
+
+## Angular + Spring Boot CRUD Full Stack Application Playlist
+https://www.youtube.com/playlist?list=PLGRDMO4rOGcNzi3CpBWsCdQSzbjdWWy-f 
+ 
+## Fetching & Displaying Current Date in Angular
+https://www.youtube.com/watch?v=ofX6zb4rHM0 
+
+## How to connect MySQL in Java using Eclipse IDE
+https://www.youtube.com/watch?v=wR9kKoug5iA&t=759s 
+
+## How to connect Spring Boot with MySQL in Eclipse IDE 
+https://www.youtube.com/watch?v=xRH_YtzErhU 
+
+## How to run Spring Boot Project in Eclipse IDE
+https://www.youtube.com/watch?v=8mlM9s--xfw 
+
+## First Angular Program using Eclipse IDE
+https://www.youtube.com/watch?v=xBiC2z7tqC8&t=19s 
+
+## Angular App Tutorial in Eclipse IDE
+https://www.youtube.com/watch?v=CoCMhKUjsyQ&t=65s 
+
+## Creating an Angular Program in Eclipse IDE
+https://www.youtube.com/watch?v=Cwvc9dIkBvw 
+
+
+
+
