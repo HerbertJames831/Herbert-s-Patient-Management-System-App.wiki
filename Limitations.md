@@ -12,7 +12,7 @@
 ### Solution: I solved this with the help of this video: https://www.youtube.com/watch?v=QmKdodJU-js 
 
 
-## 2 . I had the "Access to XMLHttpRequest has been blocked by CORS policy NoAccess-Control-Allow-Origin Header found
+## 2 . I had the "Access to XMLHttpRequest has been blocked by CORS policy NoAccess-Control-Allow-Origin Header found"
 
 ###Screenshot
 ![image](https://github.com/HerbertJames831/Herbert-s-Patient-Management-System-App/assets/91437818/62f99f1a-81d5-42d1-9982-018b6dabfd3e)
