@@ -133,42 +133,42 @@ https://reflectoring.io/spring-cors/
 ## Getting Started| Enabling Cross Origin Requests for a RESTful Web Service
 [Getting Started | Enabling Cross Origin Requests for a RESTful Web Service (spring.io)](https://spring.io/guides/gs/rest-service-cors/#controller-method-cors-configuration) 
 
-##CORS with Spring|Baeldung
+## CORS with Spring|Baeldung
 https://www.baeldung.com/spring-cors 
 
-##Spring Boot CORS Configuration Example- HowToDoInJava
+## Spring Boot CORS Configuration Example- HowToDoInJava
 https://howtodoinjava.com/spring-boot2/spring-cors-configuration/ 
 
-##A to Z list of common illnesses and conditions |NHS inform 
+## A to Z list of common illnesses and conditions |NHS inform 
 https://www.nhsinform.scot/illnesses-and-conditions/a-to-z 
 
-##How to format source code in Visual Studio Code(VSCode)
+## How to format source code in Visual Studio Code(VSCode)
 https://mkyong.com/vscode/how-to-format-source-code-in-visual-studio-code-vscode/ 
 
-##How to Automatically Indent Your Code in Visual Studio Code
+## How to Automatically Indent Your Code in Visual Studio Code
 https://itsfoss.com/auto-indent-vs-code/#:~:text=The%20indent%20in%20code%20refers,or%20move%20back)%20indent%20again. 
 
-##Navbar- Bootstrap
+## Navbar- Bootstrap
 https://getbootstrap.com/docs/4.0/components/navbar/? 
 
-##Forms- Bootstrap
+## Forms- Bootstrap
 https://getbootstrap.com/docs/4.0/components/forms/ 
 Buttons- Bootstrap
 https://getbootstrap.com/docs/4.0/components/buttons/ 
 
-##HTML Div Tag Border Example
+## HTML Div Tag Border Example
 https://way2tutorial.com/html/example/html_div_tag_border_example.php 
 
-##Top 20 Blue Hex Codes for Brilliant to Baby Blues
+## Top 20 Blue Hex Codes for Brilliant to Baby Blues
 https://louisem.com/417898/blue-hex-codes#:~:text=Pure%20blue%20is%20one%20of,green%2C%20all%20the%20blue%20component. 
 
-##Validation- Bootstrap
+## Validation- Bootstrap
 https://getbootstrap.com/docs/5.0/forms/validation/ 
 
-##Bootstrap 5 Form Validation
+## Bootstrap 5 Form Validation
 https://www.w3schools.com/bootstrap5/bootstrap_form_validation.php 
 
-##A Complete Guide To Routing In Angular – Smashing Magazine
+## A Complete Guide To Routing In Angular – Smashing Magazine
 https://www.smashingmagazine.com/2018/11/a-complete-guide-to-routing-in-angular/ 
 
 ## Parameterized Routes – Angular
@@ -189,25 +189,25 @@ https://www.c-sharpcorner.com/blogs/angular-crud-operations
 ## CRUD  - definition & overview  - Sumo Logic
 https://www.sumologic.com/glossary/crud/ 
 
-##CRUD Operations – What is CRUD?
+## CRUD Operations – What is CRUD?
 https://www.freecodecamp.org/news/crud-operations-explained/ 
 
 ## What are CRUD Operations? Examples, Tutorials & More
 https://stackify.com/what-are-crud-operations/ 
 
-##What is CRUD? Create, Read, Update and Delete
+## What is CRUD? Create, Read, Update and Delete
 https://www.crowdstrike.com/cybersecurity-101/observability/crud/ 
 
-##Angular Basics: How To Use HttpClient in Angular
+## Angular Basics: How To Use HttpClient in Angular
 https://www.telerik.com/blogs/angular-basics-how-to-use-httpclient 
 
 ## ActivatedRoute – js - API
 https://v2.angular.io/docs/js/latest/api/router/index/ActivatedRoute-interface.html 
 
-##How to Subscribe to The Result of an API Call in Angular
+## How to Subscribe to The Result of an API Call in Angular
 https://blog.devgenius.io/how-to-subscribe-to-the-result-of-your-api-call-in-angular-24d418a89646 
 
-##HTTP Example with Observables- Angular
+## HTTP Example with Observables- Angular
 https://codecraft.tv/courses/angular/http/http-with-observables/ 
 
 ## Observables and Subscriptions In Angular| by Aidan McBride
