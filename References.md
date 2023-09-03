@@ -77,27 +77,25 @@ https://www.javatpoint.com/jpa-one-to-many-mapping
 JPA Many-To-Many Mapping
 https://www.javatpoint.com/jpa-many-to-many-mapping 
 
- ##JPA Queries
-
-Types of JPA Queries
+## Types of JPA Queries
 https://www.baeldung.com/jpa-queries 
 
-How to return HTTP Status Codes in a Spring Boot Application 
+## How to return HTTP Status Codes in a Spring Boot Application 
 https://stackabuse.com/how-to-return-http-status-codes-in-a-spring-boot-application/ 
 
-Visual Studio Code Key Bindings
+## Visual Studio Code Key Bindings
 https://code.visualstudio.com/docs/getstarted/keybindings
 
-25 Most Used VS Code Shortcuts And More + Cheat Sheet
+## 25 Most Used VS Code Shortcuts And More + Cheat Sheet
 https://www.crio.do/blog/vs-code-shortcuts/ 
 
-Tables . Bootstrap
+## Tables . Bootstrap
 https://getbootstrap.com/docs/4.0/content/tables/ 
 
-Bootstrap- The most popular HTML, CSS and JS library in the world
+## Bootstrap- The most popular HTML, CSS and JS library in the world
 https://getbootstrap.com/ 
 
-Patient Addresses(Daft.ie)
+## Patient Addresses(Daft.ie)
 https://www.daft.ie/for-sale/detached-house-greystone-house-ballyclery-kinvara-co-galway/5311033 
 
 https://www.daft.ie/for-sale/detached-house-bushfield-loughrea-co-galway/5352064 
@@ -118,115 +116,113 @@ https://www.daft.ie/for-sale/detached-house-cloonmore-tuam-co-galway/5385823
 https://www.daft.ie/for-sale/bungalow-kylebeg-tynagh-loughrea-co-galway/5286996 
 https://www.daft.ie/for-sale/detached-house-kilkerrin-connemara/5360967 
 
-100 Irish First Names and their beautiful meannings
+##100 Irish First Names and their beautiful meanings
 https://www.irishcentral.com/roots/100-irish-language-first-names-meanings 
 101 Top Irish Surnames/ Last Names(LOTS Of COOL Facts)
 https://www.theirishroadtrip.com/irish-last-names-and-irish-surnames/ 
 
-400+ Irish Last Names
+## 400+ Irish Last Names
 https://nameberry.com/list/120/irish-surname-names 
 Submodule 22.3: Angular HTTP Client- Practice
 https://elearn.ellak.gr/mod/book/tool/print/index.php?id=5520 
 
-Configuring CORS with Spring Boot and Spring Security
+## Configuring CORS with Spring Boot and Spring Security
 https://reflectoring.io/spring-cors/ 
 
-Getting Started| Enabling Cross Origin Requests for a RESTful Web Service
+## Getting Started| Enabling Cross Origin Requests for a RESTful Web Service
 [Getting Started | Enabling Cross Origin Requests for a RESTful Web Service (spring.io)](https://spring.io/guides/gs/rest-service-cors/#controller-method-cors-configuration) 
 
-CORS with Spring|Baeldung
+##CORS with Spring|Baeldung
 https://www.baeldung.com/spring-cors 
 
-Spring Boot CORS Configuration Example- HowToDoInJava
+##Spring Boot CORS Configuration Example- HowToDoInJava
 https://howtodoinjava.com/spring-boot2/spring-cors-configuration/ 
 
-
-A to Z list of common illnesses and conditions |NHS inform 
+##A to Z list of common illnesses and conditions |NHS inform 
 https://www.nhsinform.scot/illnesses-and-conditions/a-to-z 
 
-How to format source code in Visual Studio Code(VSCode)
+##How to format source code in Visual Studio Code(VSCode)
 https://mkyong.com/vscode/how-to-format-source-code-in-visual-studio-code-vscode/ 
 
-How to Automatically Indent Your Code in Visual Studio Code
+##How to Automatically Indent Your Code in Visual Studio Code
 https://itsfoss.com/auto-indent-vs-code/#:~:text=The%20indent%20in%20code%20refers,or%20move%20back)%20indent%20again. 
 
-Navbar- Bootstrap
+##Navbar- Bootstrap
 https://getbootstrap.com/docs/4.0/components/navbar/? 
 
-Forms- Bootstrap
+##Forms- Bootstrap
 https://getbootstrap.com/docs/4.0/components/forms/ 
 Buttons- Bootstrap
 https://getbootstrap.com/docs/4.0/components/buttons/ 
 
-HTML Div Tag Border Example
+##HTML Div Tag Border Example
 https://way2tutorial.com/html/example/html_div_tag_border_example.php 
 
-Top 20 Blue Hex Codes for Brilliant to Baby Blues
+##Top 20 Blue Hex Codes for Brilliant to Baby Blues
 https://louisem.com/417898/blue-hex-codes#:~:text=Pure%20blue%20is%20one%20of,green%2C%20all%20the%20blue%20component. 
 
-Validation- Bootstrap
+##Validation- Bootstrap
 https://getbootstrap.com/docs/5.0/forms/validation/ 
 
-Bootstrap 5 Form Validation
+##Bootstrap 5 Form Validation
 https://www.w3schools.com/bootstrap5/bootstrap_form_validation.php 
 
-A Complete Guide To Routing In Angular – Smashing Magazine
+##A Complete Guide To Routing In Angular – Smashing Magazine
 https://www.smashingmagazine.com/2018/11/a-complete-guide-to-routing-in-angular/ 
 
-Parameterised Routes – Angular
+## Parameterized Routes – Angular
 https://codecraft.tv/courses/angular/routing/parameterised-routes/ 
 
-Understanding the Purpose of Routing in Angular
+## Understanding the Purpose of Routing in Angular
 https://www.pluralsight.com/guides/understanding-purpose-routing-angular  
 
-
-Using Route Parameters
+## Using Route Parameters
 https://angular-training-guide.rangle.io/routing/routeparams 
 
-Angular CRUD Operations Example
+## Angular CRUD Operations Example
 https://www.javaguides.net/2021/08/angular-crud-example.html 	
 
-CRUD Operations In Angular Application
+## CRUD Operations In Angular Application
 https://www.c-sharpcorner.com/blogs/angular-crud-operations 
 
-CRUD  - definition & overview  - Sumo Logic
+## CRUD  - definition & overview  - Sumo Logic
 https://www.sumologic.com/glossary/crud/ 
 
-CRUD Operations – What is CRUD?
+##CRUD Operations – What is CRUD?
 https://www.freecodecamp.org/news/crud-operations-explained/ 
 
-What are CRUD Operations? Examples, Tutorials & More
+## What are CRUD Operations? Examples, Tutorials & More
 https://stackify.com/what-are-crud-operations/ 
 
-What is CRUD? Create, Read, Update and Delete
+##What is CRUD? Create, Read, Update and Delete
 https://www.crowdstrike.com/cybersecurity-101/observability/crud/ 
 
-Angular Basics: How To Use HttpClient in Angular
+##Angular Basics: How To Use HttpClient in Angular
 https://www.telerik.com/blogs/angular-basics-how-to-use-httpclient 
 
-ActivatedRoute – js - API
+## ActivatedRoute – js - API
 https://v2.angular.io/docs/js/latest/api/router/index/ActivatedRoute-interface.html 
 
-How to Subscribe to The Result of an API Call in Angular
+##How to Subscribe to The Result of an API Call in Angular
 https://blog.devgenius.io/how-to-subscribe-to-the-result-of-your-api-call-in-angular-24d418a89646 
 
-HTTP Example with Observables- Angular
+##HTTP Example with Observables- Angular
 https://codecraft.tv/courses/angular/http/http-with-observables/ 
 
-Observables and Subscriptions In Angular| by Aidan McBride
+## Observables and Subscriptions In Angular| by Aidan McBride
 https://aidankmcbride.medium.com/observables-and-subscriptions-in-angular-c0c703bb910d 
  
-RxJS in Angular: When To Subscribe? (Rarely)
+## RxJS in Angular: When To Subscribe? (Rarely)
 https://indepth.dev/posts/1279/rxjs-in-angular-when-to-subscribe-rarely 
 
-Angular 16 ActivatedRoute Route Tutorial with Example
+## Angular 16 ActivatedRoute Route Tutorial with Example
 https://www.positronx.io/understand-angular-7-activatedroute-route-and-its-usage/#:~:text=In%20this%20tutorial%20you%20will,within%20the%20angular%20app's%20memory. 
 
-ActivatedRoute in Angular
+## ActivatedRoute in Angular
 https://www.tektutorialshub.com/angular/activatedroute-in-angular/ 
 
-RxJS- Subscribe Arguments
+## RxJS- Subscribe Arguments
 https://rxjs.dev/deprecations/subscribe-arguments 
 
-Irish Names & Surnames  - Irish Family History Centre
+## Irish Names & Surnames  - Irish Family History Centre
 https://www.irishfamilyhistorycentre.com/article/irish-names-surnames/
