@@ -32,8 +32,7 @@ Made commits on GitHub for individual components of the Angular App
 Finished Spring Boot Application
 
 # 2/9/23
-Finished Angular Application 
-Tested Spring Boot and Angular App in Virtual Machine
+Finished Angular Application; Tested Spring Boot and Angular App in Virtual Machine
 
 
 
